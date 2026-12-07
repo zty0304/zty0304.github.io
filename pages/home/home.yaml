@@ -39,6 +39,9 @@ links:
   - label: Email
     icon: email
     url: mailto:kusurizhang@gmail.com
+  - label: Google Scholar
+    icon: google-scholar
+    url: "https://scholar.google.com/citations?user=LEbDfKYAAAAJ&hl=en"
   - label: GitHub
     icon: github
     url: https://github.com/zty0304
