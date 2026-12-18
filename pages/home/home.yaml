@@ -59,7 +59,7 @@ news_count: 5                 # shown at first; older ones sit behind "Show earl
 news:
   - date: Dec 2026
     icon: 🎉
-    text: Our paper ScaffoldTree was accepted at ICLR 2027.
+    text: Our paper ScaffoldTree was accepted to ICLR 2027.
   - date: Jul 2026
     icon: 🎓
     text: Passed my **Ph.D. dissertation defense** on July 31, 2026.
