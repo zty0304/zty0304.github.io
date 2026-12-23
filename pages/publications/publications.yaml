@@ -39,10 +39,26 @@ groups:
 papers:
 
   # ── International conference papers ─────────────────────────
+  - title: "ScaffoldTree: Scaffold-to-Subtree Diffusion for 3D Tree Generation"
+    authors: [Hao Jin, Tianyu Zhang, Xusheng Du, Shaojun Hu, Haoran Xie]
+    venue: 15th International Conference on Learning Representations
+    venue_short: ICLR 2027
+    group: conference
+    date: 2027-04
+    selected: true
+    image: figures/scaffoldtree.png
+    summary: >-
+      A diffusion-based method for 3D tree generation via hierarchical scaffold-to-subtree decomposition.
+    links:
+      project: 
+      doi:
+      code: 
+      
   - title: Structure-Color Disentangled Anime Hair Synthesis via Flow Line
     authors: [Tianyu Zhang, I-Chao Shen, Haoran Xie]
     venue: SIGGRAPH Asia 2026
     venue_short: SIGGRAPH Asia 2026
+    details: KLCC, Kuala Lumpur, Malaysia
     group: conference
     date: 2026-12
     selected: true
@@ -57,7 +73,8 @@ papers:
 
   - title: Sketch-Based Rust Texture Generation Using Diffusion Model
     authors: [Yongming Zhang, Tianyu Zhang, Kazunori Miyata, Haoran Xie]
-    venue: 9th IIEEJ International Conference on Image Electronics and Visual Computing (IEVC 2026)
+    venue: 9th IIEEJ International Conference on Image Electronics and Visual Computing
+    venue_short: IEVC 2026
     details: Hiroshima, Japan
     award: Best Paper Award
     group: conference
@@ -78,7 +95,8 @@ papers:
 
   - title: Sketch-Guided Anime Hair Editing Using Multimodal Diffusion Transformer
     authors: [Tianyu Zhang, I-Chao Shen, Haoran Xie]
-    venue: The 40th Annual AAAI Conference on Artificial Intelligence (AAAI 2026)
+    venue: The 40th Annual AAAI Conference on Artificial Intelligence 
+    venue_short: AAAI 2026
     details: Student Abstract and Poster Program, Singapore
     group: conference
     date: 2026-01
