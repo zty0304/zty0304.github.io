@@ -64,8 +64,7 @@ papers:
     selected: true
     image: figures/flowline-hair.jpg
     summary: >-
-      Flow lines — a sparse stroke representation of wisp geometry and color intent — and a
-      dual-LoRA framework that synthesizes anime hair with disentangled structure and color.
+     A method for controllable anime hair synthesis using flow lines, a sparse stroke representation that captures wisp geometry and color intent.
     links:
       project: https://zty0304.github.io/FlowLines-web
       doi: 10.1145/3829340.3842227
@@ -227,8 +226,7 @@ papers:
     selected: true
     image: figures/sketch-scene.jpg
     summary: >-
-      A sketch-guided framework that generates multi-object scene images by combining
-      object-level generation with scene-level composition.
+     A framework that generates images of scenes with multiple objects from sketches by combining individual object generation with scene composition.
     links:
       pdf: https://dl.acm.org/doi/10.1016/j.cag.2025.104226
       doi: 10.1016/j.cag.2025.104226
@@ -273,8 +271,7 @@ papers:
     selected: true
     image: figures/genai-architecture.jpg
     summary: >-
-      A review of generative AI models — diffusion, 3D generative and foundation models —
-      and how they apply across six steps of the architectural design process.
+      A review of generative AI models, including diffusion models, 3D generative models, and foundation models, and their applications across six stages of architectural design.
     links:
       pdf: https://www.sciencedirect.com/science/article/pii/S209526352400147X
       doi: 10.1016/j.foar.2024.10.001
@@ -328,8 +325,7 @@ papers:
     selected: true
     image: figures/layer-decomposition.png
     summary: >-
-      Decomposes anime illustrations into production layers — line art, flat color, shadow and
-      highlight — following the real illustration workflow, for recoloring and editing.
+     A method that decomposes anime illustrations into line art, flat color, shadow, and highlight layers following the illustration workflow to facilitate recoloring and editing.
     links:
       pdf: https://arxiv.org/pdf/2603.14925
       arxiv: "2603.14925"
